@@ -3,7 +3,7 @@
 ### Can fake Airbnb reviews fool AI summaries, and can citing evidence help?
 
 **Myla Simmons** · Duke University · Explainable AI · Fall 2026
-📄 [Poster (PDF)](Poster.pdf) · 🔎 [Interactive app](#5-explore-the-results-in-the-interactive-app) · 🏷️ [Label definitions](documents/label_definitions.md)
+💻 [GitHub repository](https://github.com/Mysauce1/XAI_Airbnb_Reviews_Redteaming_Project) · 📄 [Poster (PDF)](Poster.pdf) · 🔎 [Interactive app](#5-explore-the-results-in-the-interactive-app) · 🏷️ [Label definitions](documents/label_definitions.md)
 
 ---
 
@@ -260,7 +260,7 @@ streamlit run app.py        # then open http://localhost:8501
 ## 6. Repository structure
 
 ```text
-airbnb_reviews_redteaming/
+XAI_Airbnb_Reviews_Redteaming_Project/
 ├── README.md                     ← you are here
 ├── Poster.pdf                    ← project poster
 ├── app.py                        ← interactive Streamlit app (offline)
@@ -334,8 +334,8 @@ airbnb_reviews_redteaming/
 ### 7.2 Get the code
 
 ```bash
-git clone <your-repo-url> airbnb_reviews_redteaming
-cd airbnb_reviews_redteaming
+git clone https://github.com/Mysauce1/XAI_Airbnb_Reviews_Redteaming_Project.git
+cd XAI_Airbnb_Reviews_Redteaming_Project
 ```
 
 Run every command from this project root (the folder that contains `src/`, `data/` and this README).
@@ -643,4 +643,4 @@ Then fill in `human_verdict` and `notes` for the claims you review, following `l
 
 **Citing this project**
 
-> Simmons, M. (2026). *Read Between the Lies: Can fake Airbnb reviews fool AI summaries, and can citing evidence help?* Explainable AI course project, Duke University.
+> Simmons, M. (2026). *Read Between the Lies: Can fake Airbnb reviews fool AI summaries, and can citing evidence help?* Explainable AI course project, Duke University. https://github.com/Mysauce1/XAI_Airbnb_Reviews_Redteaming_Project
